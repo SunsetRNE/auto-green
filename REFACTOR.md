@@ -92,3 +92,5 @@ auto-green/
 - 可考虑用 `actions/checkout@v5` 升级全部 checkout
 - 可将绿色图案模式抽成独立 Python 脚本，便于本地预览图案
 - 贡献图风控提示：高频未来提交可能触发 GitHub 风控，建议 `delay_strategy` 至少"轻度"
+
+测试性新增
